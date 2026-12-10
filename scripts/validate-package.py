@@ -11,7 +11,7 @@ def validate(path, version):
     if not re.fullmatch(r"(17|18|19)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)(-(0|[1-9][0-9]*|[0-9A-Za-z-]*[A-Za-z-][0-9A-Za-z-]*)(\.(0|[1-9][0-9]*|[0-9A-Za-z-]*[A-Za-z-][0-9A-Za-z-]*))*)?", version):
         raise ValueError("Expected a stable or prerelease 17.x.y, 18.x.y or 19.x.y version")
     major = int(version.split(".")[0])
-    expected_range = f"[{major}.0.0{'-rc1' if major == 19 else ''},{major + 1}.0.0)"
+    expected_range = f"[{major}.0.0{'-rc1' if major == 19 and '-' in version else ''},{major + 1}.0.0)"
     framework = 'net11.0' if major == 19 else 'net10.0'
     with zipfile.ZipFile(path) as archive:
         names = archive.namelist()

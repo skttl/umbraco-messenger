@@ -9,7 +9,7 @@
     <RazorCompileOnPublish>false</RazorCompileOnPublish>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Umbraco.Cms" Version="19.0.0-rc1" />
+    <PackageReference Include="Umbraco.Cms" Version="19.0.0" />
     <ProjectReference Include="../../src/Umbraco.Community.Messenger/Umbraco.Community.Messenger.csproj" />
   </ItemGroup>
   <ItemGroup>

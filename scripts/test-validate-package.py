@@ -34,7 +34,7 @@ class PackageValidationTests(unittest.TestCase):
             for suffix in ("", "-rc1", "-beta.2", "-0", "-alpha-1"):
                 version = f"{major}.0.0{suffix}"
                 with self.subTest(version=version), tempfile.TemporaryDirectory() as directory, contextlib.redirect_stdout(io.StringIO()):
-                    path = self.package(directory, dependency=f"[{major}.0.0{'-rc1' if major == 19 else ''},{major + 1}.0.0)", version=version)
+                    path = self.package(directory, dependency=f"[{major}.0.0{'-rc1' if major == 19 and suffix else ''},{major + 1}.0.0)", version=version)
                     validator.validate(path, version)
 
     def test_accepts_net11_static_web_asset_build_files(self):

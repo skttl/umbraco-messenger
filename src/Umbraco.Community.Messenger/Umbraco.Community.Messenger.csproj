@@ -5,7 +5,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <PackageId>Umbraco.Community.Messenger</PackageId>
-    <Version>19.0.0-rc1</Version>
+    <Version>19.0.0</Version>
     <Authors>skttl</Authors>
     <Description>Internal threaded messaging for Umbraco backoffice users.</Description>
     <PackageTags>umbraco;umbraco-marketplace;messenger;messages;editors</PackageTags>
@@ -19,7 +19,7 @@
   </PropertyGroup>
   <ItemGroup>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
-    <PackageReference Include="Umbraco.Cms.Api.Management" Version="[19.0.0-rc1,20.0.0)" />
+    <PackageReference Include="Umbraco.Cms.Api.Management" Version="[19.0.0,20.0.0)" />
     <!-- Keep the supported lower-bound graph on patched dependency releases. -->
     <PackageReference Include="Microsoft.OpenApi" Version="3.11.0" />
     <PackageReference Include="MessagePack" Version="3.1.12" />

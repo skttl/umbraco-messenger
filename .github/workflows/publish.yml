@@ -44,7 +44,6 @@ jobs:
           dotnet-version: |
             10.0.x
             11.0.x
-          dotnet-quality: preview
       - name: Validate source version, test and pack
         shell: bash
         run: |
