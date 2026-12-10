@@ -12,7 +12,7 @@ dotnet restore Umbraco.Community.Messenger.slnx --configfile NuGet.Config
 dotnet test tests/Umbraco.Community.Messenger.Tests --configuration Release --no-restore
 dotnet build demo/Messenger.TestSite --configuration Debug --no-restore
 dotnet pack src/Umbraco.Community.Messenger --configuration Release --no-restore --output artifacts
-python scripts/validate-package.py artifacts/Umbraco.Community.Messenger.19.0.0-rc1.nupkg 19.0.0-rc1
+python scripts/validate-package.py artifacts/Umbraco.Community.Messenger.19.0.0.nupkg 19.0.0
 ```
 
 The checked-in npm configuration handles the backoffice's peer dependency graph. The generated authenticated TypeScript SDK is committed under the client source; `npm run generate-client` regenerates it from the running local demo's OpenAPI endpoint. Client assets are bundled into static web assets; consuming sites need no npm build.
